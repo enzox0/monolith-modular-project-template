@@ -723,3 +723,7 @@ monolith-modular-project-template/
 ## License
 
 This project is licensed under the MIT License - see the LICENSE file for details.
+
+---
+
+**Created by [enzox0](https://github.com/enzox0)**
